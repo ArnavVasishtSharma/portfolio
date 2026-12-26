@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Fira+Code:wght@700&family=Antic&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg: #F7F5F1;
+    --panel: #FFFFFF;
+    --panel-border: #E5E1D8;
+    --text: #14140F;
+    --text-muted: #6B6A62;
+    --cyan: #0C7A6E;
+    --amber: #A5691A;
+    --hero-accent: #A5691A;
+  }
+
+  :root.dark {
+    --bg: #0B0F14;
+    --panel: #121822;
+    --panel-border: #212C39;
+    --text: #E7EDF3;
+    --text-muted: #8B98A8;
+    --cyan: #5EEAD4;
+    --amber: #F2A93B;
+    --hero-accent: #C3E41D;
+  }
+
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+
+  body {
+  background-color: var(--bg);
+  color: var(--text);
+  font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+  overflow-x: clip;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+  a:focus-visible,
+  button:focus-visible {
+    outline: 2px solid var(--cyan);
+    outline-offset: 2px;
+  }
+}
+
+
+/* ...keep your existing @layer utilities block (.eyebrow, .cursor-blink, .pulse-dot, .grid-bg) unchanged below this */
